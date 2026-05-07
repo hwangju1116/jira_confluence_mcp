@@ -1,0 +1,5 @@
+fastmcp
+jira
+uvicorn
+python-dotenv
+requests
